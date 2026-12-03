@@ -10,11 +10,9 @@ class Solution {
             
             char ch = s.charAt(ind);
 
-            if(stk.isEmpty())
+            if(stk.isEmpty() || ch!=stk.peek())
                 stk.push(ch);
 
-            else if(ch!=stk.peek())
-                stk.push(ch);
             else
                 stk.pop();
 
