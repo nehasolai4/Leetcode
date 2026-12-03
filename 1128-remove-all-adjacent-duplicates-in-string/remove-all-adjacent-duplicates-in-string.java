@@ -3,20 +3,16 @@ class Solution {
         
         Deque<Character> stk = new ArrayDeque<>();
 
-
-        int ind=1;
         stk.push(s.charAt(0));
-        while(ind<s.length()){
+        for(int i=1;i<s.length();i++){
             
-            char ch = s.charAt(ind);
+            char ch = s.charAt(i);
 
             if(stk.isEmpty() || ch!=stk.peek())
                 stk.push(ch);
 
             else
-                stk.pop();
-
-            ind++;    
+                stk.pop(); 
         }
 
         String res="";
