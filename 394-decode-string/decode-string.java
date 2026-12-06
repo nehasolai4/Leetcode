@@ -28,11 +28,11 @@ class Solution {
                 }
                 stk.pop();
                 int num=Integer.parseInt(stk.pop());
-                String sub2="";
+                StringBuilder sub2= new StringBuilder();
                 for(int j=0;j<num;j++){
-                    sub2+=sub1;
+                    sub2.append(sub1);
                 }
-                stk.push(sub2);
+                stk.push(sub2.toString());
             }
         }
 
