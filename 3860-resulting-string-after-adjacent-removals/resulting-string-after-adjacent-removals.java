@@ -8,8 +8,7 @@ class Solution {
 
             if(!stk.isEmpty()){
                 
-                if(ch+1==stk.peek() || ch-1==stk.peek() ||
-                ((ch=='a' && stk.peek()=='z')||(ch=='z' && stk.peek()=='a')))
+                if(ch+1==stk.peek() || ch-1==stk.peek() || (ch=='a' && stk.peek()=='z')||(ch=='z' && stk.peek()=='a'))
                     stk.pop();
                 else
                     stk.push(ch);
