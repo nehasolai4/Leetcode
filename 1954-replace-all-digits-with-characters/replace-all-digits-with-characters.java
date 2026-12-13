@@ -11,8 +11,7 @@ class Solution {
                 result.append(ch);
             }
             else{
-                char ch2 = (char)(s.charAt(i-1)+(ch-'0'));
-                result.append(ch2);
+                result.append((char)(s.charAt(i-1)+(ch-'0')));
             }
         }
 
